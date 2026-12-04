@@ -27,6 +27,15 @@
 #     when the asset's next line arrives exactly one step later; a later
 #     line means the order was rejected and the mirror drops it.
 #
+# Verified results (grade-local, fresh kit level 110, commit db71609):
+#   practice score 1,062,052,000,633 pBTC; final 1.0786 BTC; worst
+#   drawdown 15,341 ppm (1.53%); 3 trades (ETH 2, SOL 1, RAY 0).
+#   Robustness: sub-windows 1.000 / 1.000 / 1.000 / 1.062bn; perturbed
+#   twins mean 1.028bn (min 1.006bn); inverted bear window 1.000bn, 0 trades.
+#   Practice top 1 is 1,276,948,374,502 pBTC, so this entry is ~17% behind
+#   it on the practice window and does not chase the top prize there; it is
+#   the best robust variant found (see STRATEGY.md).
+#
 # Standard library only. No network, no files, no environment reads.
 
 import json
